@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BTC 每日報告 2026-12-21</title>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--fg:#1d1d1f;--muted:#666;--line:#e3e3e0;--up:#0a8f3c;--down:#d12c2c;--accent:#e08a00;--chip:#f0efe9}
+@media (prefers-color-scheme:dark){:root{--bg:#121214;--card:#1c1c1f;--fg:#ececec;--muted:#a0a0a5;--line:#2e2e33;--up:#3ccf6e;--down:#ff6363;--accent:#ffb340;--chip:#26262b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif}
+main{max-width:900px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:1.6rem;margin:.2em 0}
+h2{font-size:1.25rem;margin:2em 0 .6em;padding-bottom:.3em;border-bottom:2px solid var(--accent)}
+h3{font-size:1.05rem;margin:1.4em 0 .4em}
+a{color:var(--accent)}
+.muted{color:var(--muted);font-size:.9rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+.stat .k{font-size:.82rem;color:var(--muted)}
+.stat .v{font-size:1.3rem;font-weight:700}
+.up{color:var(--up)} .down{color:var(--down)}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--chip)}
+.tag{display:inline-block;padding:0 8px;border-radius:999px;font-size:.8rem;font-weight:700;background:var(--chip)}
+.bull{color:var(--up)} .bear{color:var(--down)} .mix{color:var(--accent)}
+.hl li{margin:.4em 0}
+.term{font-size:.88rem;color:var(--muted)}
+footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-size:.88rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+<p class="muted"><a href="../index.html">← 所有報告</a></p>
+<h1>BTC 與總體經濟每日報告</h1>
+<p class="muted">台北日期：2026-12-21（週一）｜BTC 價格、恐懼與貪婪指數、OKX 資金費率／未平倉量／多空比、mempool 挖礦數據為台北約 21:33 的 API 快照（CoinGecko、alternative.me、OKX、mempool.space）。撰寫時美股尚未開盤（台北 22:30 開盤），美股收盤數據沿用美東 12/18（週五）；美債、美元為今日亞洲時段報價。各來源、各時間點數字可能不同，請以原始來源為準。</p>
+
+<h2>0. 今日重點</h2>
+<div class="card">
+<ul class="hl">
+<li><b>BTC 跌破 45,000 美元，回到上週五軋空前的位置。</b>台北 21:33 約 $44,954，24h ▼ 4.7%、7 天 ▼ 3.9%；24h 低點 $44,943 幾乎就是現價，代表賣壓持續到撰寫時。ETH、SOL 同步跌約 5.6%～5.9%。報導指出今年以來 BTC 已跌約 48%，可能是 2022 年以來最差的一年。恐懼與貪婪指數 14（極度恐懼）。<span class="tag bear">偏空</span>（<a href="https://www.coingecko.com/en/coins/bitcoin">CoinGecko</a>、<a href="https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-46-000-044044620.html">Investing.com via Yahoo</a>）</li>
+<li><b>沒有單一利空，而是多重壓力疊加：</b>ETF 上週淨流出約 9 億美元、升息環境、以及「量子電腦／AI 可能威脅比特幣密碼學」的安全疑慮延燒（德意志銀行報告將 AI 形容為比特幣安全的「存在性威脅」）；Standard Chartered 把 2026 年底目標下修到 6 萬美元。<span class="tag bear">偏空（情緒面為主）</span></li>
+<li><b>Strategy（MSTR）上週仍小量買進 1,500 BTC（約 6,830 萬美元，均價 $45,551），總持有 855,000 BTC。</b>但它賣股所得 6.3 億美元中，用來買 BTC 的只有約 11%，更多用於回購 STRC 優先股（3.28 億）與保留現金（2.33 億）。最大企業買家的購買力道明顯放緩。<span class="tag mix">中性偏空</span>（<a href="https://www.sec.gov/Archives/edgar/data/1050446/000119312526504333/mstr-20261221.htm">SEC 8-K</a>）</li>
+<li><b>香港證監會要求持牌券商暫停加密資產提領，</b>除非能證明有防止未授權轉帳的保障措施；起因是四起券商綜合帳戶遭未授權提領的事件。屬於地區性、技術性監管，但短線不利亞洲交易情緒。<span class="tag bear">略偏空（影響範圍有限）</span>（<a href="https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards">Cointelegraph</a>）</li>
+<li><b>本週焦點不變：12/23（三）21:30 PCE 通膨與 GDP、12/25 約 95～99 億美元 BTC 季度選擇權到期。</b>Fed 1 月升息機率約 85%；PCE 若偏熱，可能再推升美元與殖利率。聖誕週流動性薄，價格容易被放大波動。<span class="tag bear">偏空風險較大</span></li>
+</ul>
+</div>
+
+<h2>1. BTC 市場狀況</h2>
+<div class="grid">
+<div class="stat"><div class="k">BTC 價格（12/21 21:33 台北，CoinGecko）</div><div class="v">$44,954</div><div class="down">▼ 4.74%（24h）</div></div>
+<div class="stat"><div class="k">7 天漲跌（CoinGecko）</div><div class="v down">▼ 3.93%</div><div class="muted">30 天 ▼ 23.5%</div></div>
+<div class="stat"><div class="k">24h 區間（CoinGecko）</div><div class="v">$44,943–$47,075</div><div class="muted">振幅約 4.7%（昨天約 2.5%）</div></div>
+<div class="stat"><div class="k">24h 成交量（CoinGecko）</div><div class="v">約 $202 億</div><div class="up">▲ 較昨日約 $155 億放大（下跌放量）</div></div>
+<div class="stat"><div class="k">市值</div><div class="v">約 $9,047 億</div><div class="down">▼ 較昨日約 $9,500 億</div></div>
+<div class="stat"><div class="k">恐懼與貪婪指數（alternative.me）</div><div class="v down">14</div><div class="muted">前一天 13、前兩天 12；仍是極度恐懼</div></div>
+<div class="stat"><div class="k">ETH／SOL（CoinGecko）</div><div class="v">$1,482／$57.6</div><div><span class="down">▼ 5.6%</span>／<span class="down">▼ 5.9%</span>（24h）</div></div>
+<div class="stat"><div class="k">年化波動度（以 CoinGecko 日收盤估算）</div><div class="v">30 天約 85%／7 天約 48%</div><div class="muted">距歷史高點 ▼ 約 64.3%</div></div>
+</div>
+<p class="term">恐懼與貪婪指數：0～100 的市場情緒指標，越低代表越恐慌。年化波動度：把每日價格變動幅度換算成一年的標準差，數字越大代表價格起伏越劇烈。</p>
+<p class="muted">來源：<a href="https://www.coingecko.com/en/coins/bitcoin">CoinGecko</a>、<a href="https://alternative.me/crypto/fear-and-greed-index/">alternative.me</a>、<a href="https://thecompanychronicle.com/story/crypto-prices-today-december-21-2026">The Company Chronicle</a>（Coinbase 早盤約 $45,080）、<a href="https://fortune.com/article/price-of-bitcoin-12-21-2026/">Fortune</a>。</p>
+
+<h3>美國現貨 BTC ETF 資金流向</h3>
+<p class="term">現貨 BTC ETF：在美股掛牌、實際持有比特幣的基金，資金流入代表基金需要買進 BTC，是觀察傳統資金需求的重要指標。12/21（今天）的流量要到台北 12/22 早上才會公布，以下為上週數據。</p>
+<div class="table-wrap"><table>
+<tr><th>日期（美東）</th><th>IBIT</th><th>FBTC</th><th>GBTC</th><th>BITB</th><th>合計</th></tr>
+<tr><td>12/14（一）</td><td class="down">▼ 153.9</td><td class="down">▼ 115.4</td><td class="down">▼ 48.0</td><td class="down">▼ 3.3</td><td class="down">▼ 293.1</td></tr>
+<tr><td>12/15（二）</td><td class="down">▼ 140.7</td><td class="down">▼ 111.4</td><td>0.0</td><td>0.0</td><td class="down">▼ 250.8</td></tr>
+<tr><td>12/16（三）</td><td class="down">▼ 120.8</td><td class="down">▼ 137.9</td><td class="down">▼ 22.9</td><td>0.0</td><td class="down">▼ 281.6</td></tr>
+<tr><td>12/17（四）</td><td class="down">▼ 36.4</td><td class="down">▼ 33.0</td><td class="down">▼ 62.1</td><td class="down">▼ 7.5</td><td class="down">▼ 89.4</td></tr>
+<tr><td>12/18（五）</td><td class="up">▲ 18.6</td><td class="up">▲ 3.0</td><td>0.0</td><td>0.0</td><td class="up">▲ 12.6</td></tr>
+</table></div>
+<p class="muted">單位：百萬美元。ARKB 該來源無逐日資料（今日未取得）。上週合計約 ▼ 9.02 億美元；12 月至 12/18 累計約 ▼ 17.1 億美元（依 TFTC 逐日數據加總）。同期以太幣現貨 ETF 上週淨流入約 4,780 萬美元，結束連 11 週流出。來源：<a href="https://www.tftc.io/bitcoin-etf-flows/december-2026">TFTC（Farside 數據整理）</a>、<a href="https://thecompanychronicle.com/story/crypto-prices-today-december-21-2026">The Company Chronicle（引 SoSoValue／Cointelegraph）</a>。</p>
+<p><b>解讀：</b>連續六個交易日、約 11.5 億美元的流出在週五停止，但只是小幅回流，還談不上需求回溫。今天 BTC 再跌近 5%，週一的 ETF 流量（明早公布）會是判斷機構是否趁跌承接的關鍵。<span class="tag mix">中性偏空</span></p>
+
+<h3>鏈上資料</h3>
+<div class="table-wrap"><table>
+<tr><th>項目</th><th>最新資訊</th><th>解讀</th></tr>
+<tr><td>交易所淨流入／流出</td><td>今日未取得當日數值。前一日報告引用的資料顯示 12 月交易所流入量明顯高於 11 月。</td><td>流入交易所通常代表潛在賣壓。</td></tr>
+<tr><td>鯨魚動向</td><td>Hyperliquid 上最大的 BTC 交易者已連續約 86 天維持淨空單（CryptoQuant）。現貨大戶（1,000～10,000 BTC）在 9/30～11/21 曾逆勢增持約 12.1 萬 BTC，但為較舊資料。（<a href="https://cryptobriefing.com/hyperliquid-bitcoin-whales-net-short-86-days/">Crypto Briefing</a>、<a href="https://cryptobriefing.com/cryptoquant-bitcoin-whales-renewed-accumulation/">Crypto Briefing</a>）</td><td>衍生品大戶偏空、現貨大戶先前有承接，方向分歧。</td></tr>
+<tr><td>企業買盤</td><td>Strategy 12/14～12/20 買進 1,500 BTC（$6,830 萬，均價 $45,551），總持有 855,000 BTC、平均成本 $75,340，目前帳面虧損約 40%。（<a href="https://www.sec.gov/Archives/edgar/data/1050446/000119312526504333/mstr-20261221.htm">SEC 8-K</a>）</td><td>仍在買但規模小；資金更多轉向回購優先股與保留現金。</td></tr>
+<tr><td>礦工</td><td>12/9～12/18 礦工每天轉入交易所約 125 BTC，遠低於 1～11 月平均 569 BTC；礦工儲備約 119 萬 BTC 大致持平。全網算力約 893 EH/s，下次難度調整預估 ▼ 約 3.3%（台北 12/27 約 02:55）。（<a href="https://cryptonews.net/news/mining/33926574">Cryptonews</a>、<a href="https://mempool.space/mining">mempool.space</a>）</td><td>礦工賣壓暫時不大；但算力與難度連續下滑，代表挖礦獲利受壓。</td></tr>
+</table></div>
+<p class="term">算力：全網用來挖礦的計算能力。難度調整：約每兩週依出塊速度自動調整挖礦難度，下調通常代表有礦工關機。</p>
+
+<h3>衍生品</h3>
+<div class="table-wrap"><table>
+<tr><th>項目</th><th>數值</th><th>解讀</th></tr>
+<tr><td>資金費率（OKX BTC-USDT 永續，本期）</td><td>約 +0.0030%／8 小時（上一期結算 +0.0063%）</td><td>略為正值但很低，多方追價意願弱。</td></tr>
+<tr><td>未平倉量（OKX BTC-USDT 永續）</td><td>約 32,149 BTC（約 $14.5 億）</td><td>單一交易所數據，僅供參考；全市場未平倉量今日未取得。</td></tr>
+<tr><td>多空帳戶比（OKX，12/20 日線）</td><td>2.55（前一日 2.23）</td><td>散戶帳戶偏多單，下跌時容易出現多單連環清算。</td></tr>
+<tr><td>24h 清算量</td><td>全市場約 $3.54 億，其中多單約 $2.51 億；BTC 約 $1.70 億，多單約占 74%</td><td>以多單被迫平倉為主，跟今天的下跌方向一致。</td></tr>
+<tr><td>12/25 季度選擇權到期</td><td>約 $95～99 億 BTC 選擇權（Deribit），台北 12/25 16:00 結算</td><td>到期前後價格可能被「拉扯」，假期流動性薄更容易急漲急跌。</td></tr>
+</table></div>
+<p class="term">資金費率：永續合約多空雙方定期互付的費用，正值代表多方付錢給空方、市場偏多。未平倉量：尚未平倉的合約總量，代表槓桿規模。清算：槓桿部位虧損到保證金不足而被強制平倉。</p>
+<p class="muted">來源：<a href="https://www.okx.com/trade-swap/btc-usdt-swap">OKX API</a>、<a href="https://u.today/bitcoin-and-xrp-longs-bleed-as-hyperliquid-whales-hold-238-billion-short-morning-crypto-report">U.Today（CoinGlass 數據）</a>、<a href="https://coingabbar.com/en/bitcoin-worst-december-2026-btc-history">CoinGabbar（CoinGlass 數據）</a>、<a href="https://thecompanychronicle.com/story/crypto-prices-today-december-21-2026">The Company Chronicle</a>。清算數據時間點未明確標示，請以 <a href="https://www.coinglass.com/LiquidationData">CoinGlass</a> 為準。</p>
+
+<h2>2. 美國總體經濟</h2>
+<h3>Fed（美國聯準會）</h3>
+<ul>
+<li><b>利率現況：</b>12/9 FOMC 以 12–0 一致決議升息 1 碼至 4.00%～4.25%，為今年第二次升息；Fed 暗示明年可能還會升息。下次會議 2027/1/26～27（台北 1/28 凌晨 03:00 公布）。（<a href="https://www.washingtonpost.com/business/2026/12/09/fed-raises-interest-rates-again-trump-demands-cuts/">Washington Post</a>）</li>
+<li><b>政治壓力：</b>川普 12/17 表示對 Fed 主席 Warsh「目前為止感到失望」，並主張降息可幫助償還國債；12/6 曾要求「大幅」降息。有報導稱川普週末再呼籲大幅降息，但具體幅度今日未能以可靠來源證實。（<a href="https://www.investing.com/news/economy-news/trump-disappointed-so-far-with-feds-warsh-says-rate-cuts-could-help-pay-down-debt-5093430">Reuters via Investing.com</a>）</li>
+<li><b>官員發言：</b>今日未取得新的官員談話。上週重點：紐約 Fed 總裁 Williams 稱 AI 熱潮已成持續性通膨來源。</li>
+<li><b>市場預期：</b>CME FedWatch 顯示 1 月升息 1 碼機率約 85%（單一來源整理）。（<a href="https://thedailyscout.com/s/IVZCYsXL3zU">The Daily Scout</a>）</li>
+</ul>
+<p><span class="tag bear">偏空</span> 升息循環尚未結束，持有 BTC 這類不生利息資產的機會成本偏高；總統施壓降息則是潛在的反向變數，但目前 Fed 未鬆口。</p>
+<p class="term">FOMC：Fed 決定利率的會議。CME FedWatch：根據利率期貨價格推算市場認為下次會議升／降息機率的工具。1 碼＝0.25 個百分點。</p>
+
+<h3>經濟數據</h3>
+<div class="table-wrap"><table>
+<tr><th>數據</th><th>最新／預期</th><th>說明</th></tr>
+<tr><td>11 月 PCE 物價（12/23 公布）</td><td>預期：整體年增 3.8%；核心月增 0.2%、年增 3.3%</td><td>Fed 最重視的通膨指標，本週最重要</td></tr>
+<tr><td>10 月 PCE（已公布）</td><td>整體年增 3.8%、月增 0.3%；核心年增 3.3%（預期 3.2%，▲ 高於預期）</td><td>通膨黏著，支撐升息</td></tr>
+<tr><td>第三季 GDP 終值（12/23）</td><td>預期年化 ▲ 4.3%</td><td>經濟仍強</td></tr>
+<tr><td>初領失業金人數（12/24）</td><td>預期 19.0 萬（前值 18.1 萬）</td><td>就業市場仍緊</td></tr>
+<tr><td>11 月 CPI</td><td>年增 3.7%；核心年增 2.9%</td><td>沿用前期報告</td></tr>
+<tr><td>11 月非農、失業率</td><td>今日未取得</td><td>—</td></tr>
+</table></div>
+<p class="muted">來源：<a href="https://www.investmentnews.com/equities/pce-inflation-gauge-still-running-hot-as-december-rate-hike-looms/269173">InvestmentNews</a>、<a href="https://marketintellabs.com/research/week-ahead-pce-holiday-2026-12-21">MarketIntelLabs</a>；預期值為單一來源整理，請以官方公布為準。</p>
+<p class="term">PCE：個人消費支出物價指數，Fed 判斷通膨的主要依據。核心：排除波動大的食品與能源。</p>
+
+<h3>市場</h3>
+<div class="table-wrap"><table>
+<tr><th>指標</th><th>最新</th><th>變動</th><th>時間／來源</th></tr>
+<tr><td>S&amp;P 500</td><td>7,301.33</td><td class="up">▲ 1.46%（週 ▲ 3.33%）</td><td>12/18 收盤（今日美股尚未開盤）</td></tr>
+<tr><td>Nasdaq 綜合</td><td>24,888.18</td><td class="up">▲ 1.92%（週 ▲ 5.51%）</td><td>12/18 收盤</td></tr>
+<tr><td>10 年期美債殖利率</td><td>約 4.97%</td><td>持平（12/18 約 4.98%）</td><td>12/21 亞洲時段</td></tr>
+<tr><td>美元指數 DXY</td><td>約 106.3</td><td class="down">▼ 約 0.1%</td><td>12/21 亞洲時段（12/18 收 106.44）</td></tr>
+<tr><td>美元／日圓</td><td>約 161.7</td><td>持平</td><td>日本央行 1.5% 新利率今日生效，日圓幾乎沒動</td></tr>
+<tr><td>亞股 MSCI 亞太</td><td>—</td><td class="up">▲ 1.6%</td><td>日經 ▲ 1.3% 至 61,276；台股、韓股領漲</td></tr>
+</table></div>
+<p class="muted">來源：<a href="https://marketdowntoday.com/">Market Down Today</a>、<a href="https://thedailyscout.com/s/IVZCYsXL3zU">The Daily Scout</a>、<a href="https://abcnews.com/US/wireStory/asian-shares-advance-after-us-stocks-rally-best-139084488">AP via ABC News</a>、<a href="https://www.swissinfo.ch/eng/asian-stocks-gain-after-us-rally,-oil-advances:-markets-wrap/92575480">Bloomberg via swissinfo</a>。</p>
+<p><b>值得注意：</b>亞股今天因 AI 題材上漲，BTC 卻下跌近 5%，與風險資產明顯「脫鉤」，顯示今天的賣壓主要來自加密市場自身（ETF 流出、安全疑慮、槓桿清算），而不是整體風險偏好惡化。</p>
+<p class="term">DXY：美元對一籃子主要貨幣的強弱指數，美元走強通常對 BTC 不利。殖利率越高，代表持有無息資產的機會成本越高。</p>
+
+<h2>3. 政策與國際局勢</h2>
+<div class="table-wrap"><table>
+<tr><th>事件</th><th>發生了什麼</th><th>為何影響 BTC</th><th>方向</th></tr>
+<tr><td>量子／AI 安全疑慮</td><td>延續週末 OpenAI 橢圓曲線論文引發的討論，德意志銀行報告稱 AI 是比特幣安全的「存在性威脅」，並引用 Google 2026 年 3 月研究：量子攻擊比特幣所需資源估計下降約 20 倍。CoinShares 則認為實際的量子威脅至少還要十年。（<a href="https://stocktwits.com/news-articles/markets/cryptocurrency/deutsche-bank-calls-ai-an-existential-threat-to-bitcoin-says-quantum-fears-are-testing-its-core-promise-report/cN50mLLR9HR">Stocktwits</a>、<a href="https://cryptobriefing.com/deutsche-bank-investors-question-bitcoin-security">Crypto Briefing</a>、<a href="https://crypto.news/coinshares-quantum-threat-to-bitcoin/">crypto.news</a>）</td><td>密碼學安全是 BTC 價值的根基；只要主流機構開始公開質疑，就可能壓抑新資金進場意願。</td><td><span class="bear">▼ 偏空（中長期不確定性高）</span></td></tr>
+<tr><td>香港加密監管</td><td>香港證監會 12/21 要求持牌加密券商暫停數位資產提領服務，直到能證明可攔截未授權轉帳；同時發出三份關於資安、事件通報、客戶資產保護的通函。（<a href="https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards">Cointelegraph</a>、<a href="https://www.thestandard.com.hk/finance/article/351975/SFC-tells-brokers-virtual-asset-firms-to-tighten-cyber-controls-after-breaches">The Standard</a>）</td><td>短期限制部分香港用戶提幣，打擊亞洲交易情緒；長期可提升安全標準。</td><td><span class="bear">▼ 略偏空（範圍有限）</span></td></tr>
+<tr><td>美國加密監管</td><td>參議院確認 SEC 委員 Kristin Johnson、Steven Levine 與 CFTC 委員 Rowland、Anonick（各報導對表決日期說法不一）。CLARITY 市場結構法案仍卡在參議院；GENIUS Act 穩定幣法與 OCC 規則 2027/1/18 生效。（<a href="https://blockchainreporter.net/senate-confirms-sec-cftc-commissioners/">Blockchain Reporter</a>、<a href="https://thecompanychronicle.com/story/crypto-prices-today-december-21-2026">The Company Chronicle</a>）</td><td>監管機構人力補齊，有利後續加密規則推進；但立法遲滯讓制度確定性延後。</td><td><span class="mix">中性偏多（中長期）</span></td></tr>
+<tr><td>中東／荷莫茲海峽</td><td>海峽仍處於「受限通行」狀態，伊朗實施許可與收費制度並表示在美國解除制裁與封鎖前不會放寬；美軍中央司令部稱航運在美方護航下持續。伊朗與阿曼就臨時安全航道的談判是目前唯一外交管道。週末伊朗稱又有 4 艘油輪起火（未經獨立證實）。（<a href="https://hormuz.now/faq">Hormuz.now</a>、<a href="https://thedefensepost.com/2026/12/19/irans-guards-say-four-more-tankers-exploded-in-hormuz-in-one-day/">The Defense Post</a>）</td><td>油價上漲推升通膨與升息壓力，並壓抑風險偏好；若真正斷航，衝擊更大。</td><td><span class="bear">▼ 偏空（尾部風險高）</span></td></tr>
+<tr><td>美中貿易／關稅</td><td>川普表示 2027/1/10 到期的美中貿易休戰會延長，但新期限未公布；USTR 針對中國「產能過剩」的 301 關稅（10%～20% 級距，最高可達 40%）仍在推進，意見徵詢 1/5 截止、1/25 起公聽；178 項 301 豁免 1/9 到期。（<a href="https://www.tradelawcounsel.com/insights-news/2026/12/11/truce-extension-leaves-chinas-excess-capacity-tariff-on-the-march-clock">Nakachi Eckhardt &amp; Jacobson</a>、<a href="https://admiralmarkets.com/analytics/traders-blog/us-china-trade-truce-10-january-2027">Admiral Markets</a>）</td><td>休戰延長降低升級風險；新關稅推升物價、強化升息理由。</td><td><span class="mix">中性（多空並存）</span></td></tr>
+<tr><td>俄烏</td><td>俄方先前宣布聖誕與新年期間三段 48 小時停火（12/24～26、12/31～1/2、1/6～1/8），今日未取得新進展。（<a href="https://www.post-gazette.com/nation-world/russia-holiday-ceasefires-ukraine-ZBL2WXMS252AXTMEGX5MXKEPMU/">Post-Gazette</a>）</td><td>降低地緣風險，但能否落實不確定。</td><td><span class="bull">▲ 略偏多（不確定）</span></td></tr>
+<tr><td>機構看法下修</td><td>Standard Chartered 將 2026 年底 BTC 預測下修至 6 萬美元（目前價格仍遠低於此）。（<a href="https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-46-000-044044620.html">Investing.com via Yahoo</a>）</td><td>大型機構連續下修，反映市場信心轉弱。</td><td><span class="bear">▼ 偏空（情緒面）</span></td></tr>
+</table></div>
+
+<h2>4. 行事曆（台北時間）</h2>
+<div class="table-wrap"><table>
+<tr><th>時間</th><th>事件</th></tr>
+<tr><td>12/21（一）22:30</td><td>美股開盤；Nasdaq-100 年度成分股調整生效</td></tr>
+<tr><td>12/22（二）早上</td><td>美國現貨 BTC ETF 12/21 流量公布</td></tr>
+<tr><td>12/23（三）21:30</td><td>美國 11 月 PCE 物價、個人所得與支出、第三季 GDP 終值</td></tr>
+<tr><td>12/23（三）23:00</td><td>美國 11 月新屋銷售</td></tr>
+<tr><td>12/24（四）21:30</td><td>美國初領失業金人數；美股提前於台北 12/25 02:00 收盤</td></tr>
+<tr><td>12/24～26、12/31～1/2、1/6～1/8</td><td>俄方宣布的三段 48 小時停火</td></tr>
+<tr><td>12/25（五）16:00</td><td>Deribit BTC 季度選擇權到期（約 $95～99 億）；聖誕節美股休市</td></tr>
+<tr><td>12/27（日）約 02:55</td><td>BTC 挖礦難度調整（目前估計 ▼ 約 3.3%）</td></tr>
+<tr><td>12/28（一）</td><td>Strategy 例行 8-K（是否續買 BTC）</td></tr>
+<tr><td>本週（時間未定）</td><td>Fed 官員談話：今日未取得確切時程</td></tr>
+<tr><td>2027/1/5</td><td>USTR 對中國 301 產能過剩關稅意見徵詢截止</td></tr>
+<tr><td>2027/1/9～10</td><td>178 項 301 豁免到期；美中貿易休戰原到期日（雙方稱將延長）</td></tr>
+<tr><td>2027/1/18</td><td>GENIUS Act 穩定幣法與 OCC 規則生效</td></tr>
+<tr><td>2027/1/26～27</td><td>FOMC 會議（台北 1/28 凌晨 03:00 公布）</td></tr>
+</table></div>
+<p class="muted">來源：<a href="https://marketintellabs.com/research/week-ahead-pce-holiday-2026-12-21">MarketIntelLabs</a>、<a href="https://thecompanychronicle.com/story/crypto-prices-today-december-21-2026">The Company Chronicle</a>、<a href="https://mempool.space/">mempool.space</a>、<a href="https://admiralmarkets.com/analytics/traders-blog/us-china-trade-truce-10-january-2027">Admiral Markets</a>。時間由美東時間換算，請以官方公布為準。</p>
+
+<h2>5. 綜合觀察</h2>
+<div class="card">
+<p><b>主要驅動力：加密市場自身的需求疲弱。</b>今天亞股上漲、美元與美債平穩，BTC 卻放量下跌近 5%、跌破 45,000 美元，回吐上週五軋空反彈的大部分漲幅。這說明壓力主要不是來自總經，而是加密市場內部：ETF 連續淨流出後只是小幅止血、最大企業買家 Strategy 的買進規模縮小、加上量子／AI 安全疑慮從社群討論擴散到德意志銀行等主流機構報告。</p>
+<p><b>槓桿結構偏脆弱：</b>OKX 散戶多空帳戶比升到 2.55、資金費率仍為正值，代表不少人在下跌途中加多單；今天清算以多單為主（約占七成以上），反映這類部位正在被清洗。若繼續下跌，可能再引發連鎖清算；反之，若空方過度集中（Hyperliquid 大戶已連續 86 天淨空），也可能再出現類似上週五的急速軋空。</p>
+<p><b>總經仍是背景逆風：</b>Fed 1 月升息機率約 85%，10 年期殖利率貼近 5%、美元在近兩年高點附近。總統持續施壓降息，但目前 Fed 未改變立場。</p>
+<p><b>本週值得關注的風險：</b>（1）今晚美股開盤後與明早公布的 ETF 流量，是否出現逢低承接；（2）12/23 PCE 若高於預期，可能強化升息預期並推升美元；（3）12/25 選擇權到期與聖誕假期流動性薄弱，價格容易急漲急跌；（4）量子安全議題若有更多機構或媒體跟進，可能延續情緒性賣壓；（5）荷莫茲海峽若實質斷航，油價與通膨預期可能急升；（6）香港提幣限制是否擴大或迅速解除。</p>
+</div>
+
+<footer>
+<p>本報告由 AI 自動產生，僅供資訊參考，不構成任何投資建議。數據可能有誤或延遲，請以原始來源為準。</p>
+<p>產生日期：2026-12-21（台北時間）</p>
+</footer>
+</main>
+</body>
+</html>
